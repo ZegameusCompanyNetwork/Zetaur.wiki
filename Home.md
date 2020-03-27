@@ -1,1 +1,1 @@
-Welcome to the Zetaur wiki!
+Ignorar
