@@ -4,7 +4,7 @@ Zetaur es una aplicación de consola escrita en C#, actualmente hay dos versione
 
 ## ¿Cómo ejecutar el programa? - Windows
 Primero tienes que descargar el archivo tar de la versión más reciente [aquí](https://github.com/ZegameusCompanyNetwork/Zetaur/releases), o a través de la linea de comandos:
-`wget https://github.com/ZegameusCompanyNetwork/Zetaur/releases/download/v1.0.0.0/Zetaur.tar` donde v1.0.0.0 tiene que ser cambiada por la versión más reciente.
+`wget https://github.com/ZegameusCompanyNetwork/Zetaur/releases/download/v1.0.1.0/Zetaur.zip` donde v1.0.1.0 tiene que ser cambiada por la versión más reciente.
 Una vez descargado, descomprime el archivo tar, dentro encontrarás una carpeta llamada ZETAUR, que contiene el ejecutable, dos Dll y un par de archivos `.json`. Estos archivos son necesarios para la ejecución del programa.
 Solo con darle doble clic al archivo Ejecutable, `Zetaur.exe`, se ejecutará el programa.
 
