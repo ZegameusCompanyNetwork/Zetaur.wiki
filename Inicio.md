@@ -4,11 +4,17 @@ Zetaur es una aplicación de consola escrita en C#, actualmente hay dos versione
 
 ## ¿Cómo ejecutar el programa? - Windows
 Primero tienes que descargar el archivo tar de la versión más reciente [aquí](https://github.com/ZegameusCompanyNetwork/Zetaur/releases), o a través de la linea de comandos:
-`wget https://github.com/ZegameusCompanyNetwork/Zetaur/releases/download/v1.0.1.0/Zetaur.zip` donde v1.0.1.0 tiene que ser cambiada por la versión más reciente.
-Una vez descargado, descomprime el archivo tar, dentro encontrarás una carpeta llamada ZETAUR, que contiene el ejecutable, dos Dll y un par de archivos `.json`. Estos archivos son necesarios para la ejecución del programa.
-Solo con darle doble clic al archivo Ejecutable, `Zetaur.exe`, se ejecutará el programa.
+
+`wget https://github.com/ZegameusCompanyNetwork/Zetaur/releases/download/v1.0.1.11/win-x64.zip` donde v1.0.1.11 tiene que ser cambiada por la versión más reciente.
+Una vez descargado, descomprime el archivo zip. Dirígete a la carpeta donde lo has descomprimido y encontrarás el ejecutable `Zetaur.exe`
 
 ## ¿Cómo ejecutar el programa? - Linux
-Descargas el código fuente, lo descomprimes, te diriges al directorio donde se encuentra el archivo `Zetaur.csproj`, luego
-escribes en un terminal: `dotnet run Zetaur.csproj -r linux-x64`.
+### Forma 1:
+* Descargas el archivo linux-x64.zip con el siguiente comando:
+`wget https://github.com/ZegameusCompanyNetwork/Zetaur/releases/download/v1.0.1.11/linux-x64.zip`
+* Después descomprimes el archivo con: `unzip linux-x64.zip -d ./Zetaur/` (con la opción -d, eliges la carpeta donde descomprimir el archivo).
+* Una vez descomprimido te diriges a la carpeta y utilizas `dotnet run Zetaur.dll`
+### Forma 2:
+* Descargas el código fuente del proyecto
+* Ejecutas: `dotnet build -r linux-x64`
 
